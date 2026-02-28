@@ -1,0 +1,17 @@
+[
+  { "firstName": "Angie", "phoneNumber": "862-847-9392", "image": "/assets/images/Angie.jpg" },
+  { "firstName": "Beatrice", "phoneNumber": "917-832-4720", "image": "/assets/images/Beatrice.jpg" },
+  { "firstName": "Candice", "phoneNumber": "862-485-3750", "image": "/assets/images/Candice.jpg" },
+  { "firstName": "Carl", "phoneNumber": "804-374-2719", "image": "/assets/images/Carl.jpg" },
+  { "firstName": "Dave", "phoneNumber": "862-124-0412", "image": "/assets/images/Dave.jpg" },
+  { "firstName": "Eugene", "phoneNumber": "862-193-4852", "image": "/assets/images/Eugene.jpg" },
+  { "firstName": "Francis", "phoneNumber": "862-563-8282", "image": "/assets/images/Francis.jpg" },
+  { "firstName": "Lancelot", "phoneNumber": "862-910-3456", "image": "/assets/images/Lancelot.jpg" },
+  { "firstName": "Romeo", "phoneNumber": "726-665-2928", "image": "/assets/images/Romeo.jpg" },
+  { "firstName": "Tobias", "phoneNumber": "917-485-1938", "image": "/assets/images/Tobias.jpg" },
+  { "firstName": "Toby", "phoneNumber": "293-294-2947", "image": "/assets/images/Toby.jpg" },
+  { "firstName": "Tony", "phoneNumber": "862-345-6789", "image": "/assets/images/Tony.jpg" },
+  { "firstName": "Uncle Mike", "phoneNumber": "212-395-4957", "image": "/assets/images/Uncle Mike.jpg" },
+  { "firstName": "Zelda", "phoneNumber": "234-987-6547", "image": "/assets/images/Zelda.jpg" },
+  { "firstName": "Ziggy", "phoneNumber": "234-765-2323", "image": "/assets/images/Ziggy.jpg" }
+]
